@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fathimathu Jumana O — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">FJ<span class="brand-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#skills" onclick="toggleMenu()">Skills</a>
+  <a href="#projects" onclick="toggleMenu()">Projects</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="photo-frame">
+      <div class="photo-glow"></div>
+      <img src="photo.jpeg" alt="Fathimathu Jumana O" class="my_photo">
+      <div class="photo-border"></div>
+      <div class="photo-corner tl"></div>
+      <div class="photo-corner tr"></div>
+      <div class="photo-corner bl"></div>
+      <div class="photo-corner br"></div>
+    </div>
+    <div class="status-badge">
+      <span class="pulse-dot"></span>
+      Available for opportunities
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <p class="hero-tag">&lt; BTech CSE Student /&gt;</p>
+    <h1 class="hero-name">
+      <span class="name-line" data-text="Fathimathu">Fathimathu</span>
+      <span class="name-line accent" data-text="Jumana O">Jumana O</span>
+    </h1>
+    <p class="hero-role">Aspiring <span class="typed-text"></span><span class="cursor">|</span></p>
+    <p class="hero-desc">Building elegant, purposeful software — one line of code at a time. Passionate about turning complex problems into clean digital solutions.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-outline">Let's Connect</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Technologies</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">2+</span><span class="stat-label">Projects Built</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Curiosity</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-label"><span class="label-num">01</span><span class="label-text">About Me</span></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <h2 class="section-title">Crafting Code<br><em>With Purpose</em></h2>
+        <p>I'm a Computer Science student who sees software development as both a science and an art. I love the process of building — from whiteboarding ideas to shipping working, elegant solutions.</p>
+        <p>My toolkit spans frontend to backend, from pixel-perfect interfaces to robust database systems. Every project is a chance to learn something new and push my boundaries further.</p>
+        <div class="about-pills">
+          <span class="pill">Problem Solver</span>
+          <span class="pill">Detail-Oriented</span>
+          <span class="pill">Fast Learner</span>
+          <span class="pill">Team Player</span>
+        </div>
+      </div>
+      <div class="about-visual reveal">
+        <div class="code-block">
+          <div class="code-header">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="code-filename">profile.json</span>
+          </div>
+          <pre class="code-content"><span class="c-brace">{</span>
+  <span class="c-key">"name"</span><span class="c-punct">:</span> <span class="c-str">"Fathimathu Jumana O"</span><span class="c-punct">,</span>
+  <span class="c-key">"role"</span><span class="c-punct">:</span> <span class="c-str">"BTech CSE Student"</span><span class="c-punct">,</span>
+  <span class="c-key">"focus"</span><span class="c-punct">:</span> <span class="c-str">"Software Development"</span><span class="c-punct">,</span>
+  <span class="c-key">"location"</span><span class="c-punct">:</span> <span class="c-str">"Kerala, India"</span><span class="c-punct">,</span>
+  <span class="c-key">"passion"</span><span class="c-punct">:</span> <span class="c-arr">[</span>
+    <span class="c-str">"Web Development"</span><span class="c-punct">,</span>
+    <span class="c-str">"Problem Solving"</span><span class="c-punct">,</span>
+    <span class="c-str">"Clean Code"</span>
+  <span class="c-arr">]</span><span class="c-punct">,</span>
+  <span class="c-key">"status"</span><span class="c-punct">:</span> <span class="c-bool">true</span>
+<span class="c-brace">}</span></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-dark">
+  <div class="container">
+    <div class="section-label"><span class="label-num">02</span><span class="label-text">Skills</span></div>
+    <h2 class="section-title reveal">My <em>Toolkit</em></h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal" data-skill="Java">
+        <div class="skill-icon-wrap">
+          <div class="skill-ring"></div>
+          <span class="skill-emoji">☕</span>
+        </div>
+        <h3>Java</h3>
+        <p>Object-oriented programming & application development</p>
+        <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+      </div>
+      <div class="skill-card reveal" data-skill="Python">
+        <div class="skill-icon-wrap">
+          <div class="skill-ring"></div>
+          <span class="skill-emoji">🐍</span>
+        </div>
+        <h3>Python</h3>
+        <p>Scripting, automation & logical problem solving</p>
+        <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+      </div>
+      <div class="skill-card reveal" data-skill="C">
+        <div class="skill-icon-wrap">
+          <div class="skill-ring"></div>
+          <span class="skill-emoji">⚙️</span>
+        </div>
+        <h3>C</h3>
+        <p>Low-level programming & memory management</p>
+        <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+      </div>
+      <div class="skill-card reveal" data-skill="MySQL">
+        <div class="skill-icon-wrap">
+          <div class="skill-ring"></div>
+          <span class="skill-emoji">🗄️</span>
+        </div>
+        <h3>MySQL</h3>
+        <p>Relational databases, queries & data modeling</p>
+        <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+      </div>
+      <div class="skill-card reveal" data-skill="HTML">
+        <div class="skill-icon-wrap">
+          <div class="skill-ring"></div>
+          <span class="skill-emoji">🌐</span>
+        </div>
+        <h3>HTML</h3>
+        <p>Semantic markup & web structure</p>
+        <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+      </div>
+      <div class="skill-card reveal" data-skill="CSS">
+        <div class="skill-icon-wrap">
+          <div class="skill-ring"></div>
+          <span class="skill-emoji">🎨</span>
+        </div>
+        <h3>CSS</h3>
+        <p>Styling, layouts & responsive design</p>
+        <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-label"><span class="label-num">03</span><span class="label-text">Projects</span></div>
+    <h2 class="section-title reveal">Things I've <em>Built</em></h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal" id="proj1">
+        <div class="project-glow"></div>
+        <div class="project-number">01</div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="tag">Desktop App</span>
+            <span class="tag">Java</span>
+          </div>
+          <h3>Virtual Keyboard</h3>
+          <p>A software-based keyboard application that simulates physical keyboard input digitally — built for accessibility and ease of use.</p>
+          <div class="project-footer">
+            <div class="tech-dots">
+              <span class="tdot java">J</span>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </div>
+        <div class="project-bg-text">KB</div>
+      </div>
+
+      <div class="project-card reveal featured" id="proj2">
+        <div class="project-glow"></div>
+        <div class="project-number">02</div>
+        <div class="featured-badge">Featured</div>
+        <div class="project-content">
+          <div class="project-tags">
+            <span class="tag">Full Stack</span>
+            <span class="tag">Java</span>
+            <span class="tag">MySQL</span>
+          </div>
+          <h3>Medical Store Management System</h3>
+          <p>A complete pharmacy management solution — inventory tracking, billing, and reporting all in one, built with Java and MySQL.</p>
+          <div class="project-footer">
+            <div class="tech-dots">
+              <span class="tdot java">J</span>
+              <span class="tdot mysql">M</span>
+            </div>
+            <span class="project-arrow">→</span>
+          </div>
+        </div>
+        <div class="project-bg-text">MED</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section section-contact">
+  <div class="container">
+    <div class="section-label"><span class="label-num">04</span><span class="label-text">Contact</span></div>
+    <div class="contact-wrap reveal">
+      <div class="contact-left">
+        <h2 class="section-title">Let's Build<br><em>Something Great</em></h2>
+        <p class="contact-sub">Open to internships, collaborations, and exciting opportunities. I'd love to hear from you.</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">✦</span>
+            <span>Kannur, Kerala</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">✦</span>
+            <span>BTech CSE — Final Year</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <button class="contact-btn" onclick="showMessage()">
+          <span class="btn-text">Send a Message</span>
+          <span class="btn-icon">→</span>
+        </button>
+        <p class="contact-note">I typically respond within 24 hours</p>
+      </div>
+    </div>
+  </div>
+  <div class="contact-big-text">CONNECT</div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">Fathimathu Jumana O</span>
+    <span class="footer-line">Designed & built with passion · 2025</span>
+  </div>
+</footer>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
